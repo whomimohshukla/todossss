@@ -12,6 +12,6 @@ router.get("/", getAllTodos);
 router.get("/:id", getTodoById);
 router.post("/create", createTodo);
 router.put("/update/:id", update);
-router.delete("/delete/:id", deleteTodo);
+// router.delete("/delete/:id", deleteTodo); ???not working
 
 module.exports = router;
