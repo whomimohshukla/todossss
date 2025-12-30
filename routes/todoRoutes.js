@@ -1,8 +1,17 @@
 const express = require("express");
+const { 
+	createTodo, 
+	update, 
+	getAllTodos, 
+	getTodoById, 
+	deleteTodo 
+} = require("../controllers/todoController");
 const router = express.Router();
 
-router.get("/", (req, res) => {
-  res.send("Welcome to the Todo API Services");
-});
+router.get("/", getAllTodos);
+router.get("/:id", getTodoById);
+router.post("/create", createTodo);
+router.put("/update/:id", update);
+router.delete("/delete/:id", deleteTodo);
 
 module.exports = router;
